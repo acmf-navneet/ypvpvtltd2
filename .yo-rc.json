@@ -1,0 +1,28 @@
+{
+  "generator-jhipster" : {
+    "baseName" : "ypvpvtltd2",
+    "applicationType" : "monolith",
+    "packageName" : "com.example.inventory",
+    "authenticationType" : "jwt",
+    "buildTool" : "maven",
+    "clientFramework" : "react",
+    "databaseType" : "sql",
+    "prodDatabaseType" : "postgresql",
+    "cacheProvider" : "ehcache",
+    "serverPort" : "8097",
+    "enableHibernateCache" : true,
+    "jwtSecretKey" : "025e09638da272306e2f5e918081fe75e68d6a4bf8b5a221f87cc37982998754",
+    "serviceDiscoveryType" : "eureka",
+    "reactive" : false,
+    "nativeLanguage" : "en",
+    "languages" : [ "en" ],
+    "enableTranslation" : false,
+    "microfrontend" : false,
+    "websocket" : "false",
+    "clientPackageManager" : "npm",
+    "testFrameworks" : [ "cypress" ],
+    "skipUserManagement" : false,
+    "skipClient" : false,
+    "skipServer" : false
+  }
+}
